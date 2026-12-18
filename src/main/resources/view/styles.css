@@ -1,0 +1,40 @@
+.root-pane {
+    -fx-background-color: #f4f7f9;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+.header-box {
+    -fx-background-color: #1f3b4d;
+}
+.title-label {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+.section-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f3b4d;
+}
+.footer-box {
+    -fx-background-color: #e6edf2;
+    -fx-font-weight: bold;
+}
+.btn-primary {
+    -fx-background-color: #2e8b57;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+.btn-secondary {
+    -fx-background-color: #4a6b82;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+.btn-danger {
+    -fx-background-color: #c0392b;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+.form-pane {
+    -fx-background-color: #ffffff;
+}

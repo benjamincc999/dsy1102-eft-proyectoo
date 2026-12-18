@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.MainController" styleClass="root-pane">
+    <top>
+        <VBox spacing="10" styleClass="header-box">
+            <padding><Insets top="18" right="20" bottom="14" left="20"/></padding>
+            <Label text="Clínica Veterinaria — Gestión de Mascotas" styleClass="title-label"/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <TextField fx:id="txtBuscar" promptText="Buscar por código, nombre o propietario..." HBox.hgrow="ALWAYS"/>
+                <Button text="+ Nuevo" onAction="#onNuevo" styleClass="btn-primary"/>
+                <Button text="Editar" onAction="#onEditar" styleClass="btn-secondary"/>
+                <Button text="Eliminar" onAction="#onEliminar" styleClass="btn-danger"/>
+            </HBox>
+        </VBox>
+    </top>
+    <center>
+        <TableView fx:id="tablaMascotas">
+            <columns>
+                <TableColumn fx:id="colCodigo" text="Código" prefWidth="110"/>
+                <TableColumn fx:id="colTipo" text="Tipo" prefWidth="90"/>
+                <TableColumn fx:id="colNombre" text="Mascota" prefWidth="150"/>
+                <TableColumn fx:id="colPropietario" text="Propietario" prefWidth="210"/>
+                <TableColumn fx:id="colEstado" text="Estado" prefWidth="140"/>
+                <TableColumn fx:id="colCosto" text="Costo Estimado" prefWidth="140"/>
+            </columns>
+        </TableView>
+    </center>
+    <bottom>
+        <HBox styleClass="footer-box">
+            <padding><Insets top="10" right="20" bottom="10" left="20"/></padding>
+            <Label fx:id="lblResumen" text="Registros: 0 | Total estimado: $0"/>
+        </HBox>
+    </bottom>
+</BorderPane>
